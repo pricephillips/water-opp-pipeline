@@ -1,34 +1,34 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-11",
   "n_counties": 3120,
   "n_opp_counties": 896,
   "n_water_opp_counties": 350,
   "correlations": {
-    "r_wti_opp_rate": -0.0049,
-    "r_wti_water_opp_rate": 0.0051,
+    "r_wti_opp_rate": -0.0056,
+    "r_wti_water_opp_rate": 0.0038,
     "r_gop_opp_rate": 0.0344,
-    "partial_r_wti_opp_controlling_gop": -0.0091
+    "partial_r_wti_opp_controlling_gop": -0.0088
   },
   "models": {
     "M1": {
-      "beta_wti": -0.0049,
+      "beta_wti": -0.0056,
       "r_squared": 0.0
     },
     "M2": {
-      "beta_wti": -0.0271,
+      "beta_wti": -0.0291,
       "r_squared": 0.0036,
       "delta_r2": 0.0004
     },
     "M3": {
-      "beta_wti": 0.0344,
+      "beta_wti": 0.0357,
       "r_squared": 0.002
     }
   },
   "quadrant_counts": {
-    "quiet": 1745,
-    "other_drivers": 747,
-    "latent_risk": 479,
-    "water_driven": 149
+    "quiet": 1759,
+    "other_drivers": 749,
+    "latent_risk": 465,
+    "water_driven": 147
   },
   "interpretation": {
     "wti_is_causal": false,
